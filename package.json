@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.5.0",
   "type": "module",
-  "packageManager": "npm@11.16.0",
+  "packageManager": "npm@11.19.1",
   "engines": {
     "node": ">=24 <25",
     "npm": ">=11 <12"
@@ -39,35 +39,41 @@
     "api:types:check": "node scripts/generate-openapi-types.mjs --check"
   },
   "dependencies": {
-    "react": "^19.2.8",
-    "react-dom": "^19.2.8",
-    "react-router-dom": "^7.18.4"
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.8"
   },
   "devDependencies": {
-    "@axe-core/playwright": "^4.13.0",
+    "@axe-core/playwright": "^4.14.1",
     "@codecov/bundler-plugin-core": "^2.0.1",
     "@eslint/js": "^10.0.1",
-    "@testing-library/jest-dom": "^7.0.1",
+    "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/react": "^16.3.3",
-    "@types/node": "^26.4.1",
-    "@types/react": "^19.2.17",
-    "@types/react-dom": "^19.2.3",
-    "@vitejs/plugin-react": "^6.1.1",
-    "@vitest/coverage-v8": "^5.0.0",
-    "eslint": "^10.9.1",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "@vitest/coverage-v8": "^5.1.2",
+    "eslint": "^10.17.0",
     "eslint-plugin-react-hooks": "^7.1.1",
-    "eslint-plugin-react-refresh": "^0.5.5",
-    "globals": "^17.12.0",
-    "jsdom": "^30.0.1",
-    "markdownlint-cli2": "^0.24.0",
-    "mermaid": "^11.17.2",
-    "playwright": "^1.62.1",
+    "eslint-plugin-react-refresh": "^0.5.8",
+    "globals": "^17.15.1",
+    "jsdom": "^31.3.0",
+    "markdownlint-cli2": "^0.25.0",
+    "mermaid": "^13.0.0",
+    "playwright": "^1.66.1",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.69.0",
-    "vite": "^8.2.2",
-    "vitest": "^5.0.0"
+    "typescript-eslint": "^8.77.0",
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2"
   },
   "overrides": {
-    "braces": "npm:picomatch@^4.0.4"
+    "braces": "npm:picomatch@^4.0.4",
+    "@codecov/bundler-plugin-core": {
+      "zod": "^4.6.7"
+    },
+    "micromark-extension-math": {
+      "katex": "^0.19.1"
+    }
   }
 }
